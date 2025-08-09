@@ -40,6 +40,7 @@ const RAW_RUNTIME_STATE =
           ["vite", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:7.1.1"],\
           ["vite-plugin-vue-devtools", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:8.0.0"],\
           ["vue", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:3.5.18"],\
+          ["vue-icons-plus", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:0.1.8"],\
           ["vue-tsc", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:3.0.5"]\
         ],\
         "linkType": "SOFT"\
@@ -3121,6 +3122,7 @@ const RAW_RUNTIME_STATE =
           ["vite", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:7.1.1"],\
           ["vite-plugin-vue-devtools", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:8.0.0"],\
           ["vue", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:3.5.18"],\
+          ["vue-icons-plus", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:0.1.8"],\
           ["vue-tsc", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:3.0.5"]\
         ],\
         "linkType": "SOFT"\
@@ -3470,6 +3472,28 @@ const RAW_RUNTIME_STATE =
         "packagePeers": [\
           "@types/typescript",\
           "typescript"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["vue-icons-plus", [\
+      ["npm:0.1.8", {\
+        "packageLocation": "../../../.yarn/berry/cache/vue-icons-plus-npm-0.1.8-f56ee9de90-10c0.zip/node_modules/vue-icons-plus/",\
+        "packageDependencies": [\
+          ["vue-icons-plus", "npm:0.1.8"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:0.1.8", {\
+        "packageLocation": "./.yarn/__virtual__/vue-icons-plus-virtual-babb7c8e5a/4/.yarn/berry/cache/vue-icons-plus-npm-0.1.8-f56ee9de90-10c0.zip/node_modules/vue-icons-plus/",\
+        "packageDependencies": [\
+          ["@types/vue", null],\
+          ["vue", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:3.5.18"],\
+          ["vue-icons-plus", "virtual:48f4d2f99fca748a6995b0f6f0311a5cfad24e82d44ce149771c1478e1e9633521310b3f8c6fb334774b5a36574ee40d79882ffa89f881334b8f1f18586b4194#npm:0.1.8"]\
+        ],\
+        "packagePeers": [\
+          "@types/vue",\
+          "vue"\
         ],\
         "linkType": "HARD"\
       }]\

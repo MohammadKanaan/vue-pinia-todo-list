@@ -1,0 +1,62 @@
+.note-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 0;
+    border-bottom: 1px solid #ececec;
+    font-size: 1rem;
+}
+
+.note-item:last-child {
+    border-bottom: none;
+}
+
+.note-text {
+    flex: 1;
+    color: #333;
+    word-break: break-word;
+}
+
+.edit-input {
+    flex: 1;
+    padding: 6px 10px;
+    border: 1px solid #bdbdbd;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.edit-input:focus {
+    border-color: #1976d2;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    padding: 2px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    transition: background 0.15s;
+}
+
+.icon-btn:active {
+    background: #f0f0f0;
+}
+
+.delete-btn:hover svg circle,
+.delete-btn:focus svg circle {
+    stroke: #b71c1c;
+}
+
+.edit-btn:hover svg circle,
+.edit-btn:focus svg circle {
+    stroke: #0d47a1;
+}
+
+.strikethrough {
+    text-decoration: line-through;
+    color: #bdbdbd;
+}
